@@ -1,10 +1,10 @@
-# Arham Aqeel
+![Arham Aqeel — Product builder, software engineering and applied AI](./assets/profile-header.svg)
 
 **Product builder · Software engineering · Applied AI & data systems**
 
 I build products, software and AI/data systems that turn ambiguous problems into measurable outcomes. My work spans product discovery, rapid prototyping, system design, full-stack development, analytics and automation.
 
-[Portfolio & case studies](https://arhamaqeel.vercel.app/) · [Projects on GitHub](https://github.com/retrostyler?tab=repositories)
+**[Portfolio & case studies](https://arhamaqeel.vercel.app/)** · [Projects on GitHub](https://github.com/retrostyler?tab=repositories) · [Contribution activity](https://github.com/retrostyler#contributions-calendar)
 
 ---
 
@@ -33,6 +33,12 @@ I build products, software and AI/data systems that turn ambiguous problems into
 | Data & backend | PostgreSQL, Firebase, Supabase, REST APIs, pandas |
 | AI | LLM integration, RAG, Ollama, workflow orchestration |
 | Delivery | Git, GitHub, Docker, Vercel |
+
+## GitHub activity
+
+[![GitHub followers](https://img.shields.io/github/followers/retrostyler?style=flat-square&color=0f766e&label=Followers)](https://github.com/retrostyler?tab=followers) [![Repository stars](https://img.shields.io/github/stars/retrostyler?style=flat-square&color=0f766e&label=Repository%20stars)](https://github.com/retrostyler?tab=repositories)
+
+[Contribution history](https://github.com/retrostyler#contributions-calendar) · [Public repositories](https://github.com/retrostyler?tab=repositories)
 
 ## Exploring now
 
