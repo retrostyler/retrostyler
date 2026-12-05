@@ -12,7 +12,7 @@ I build products, software and AI/data systems that turn ambiguous problems into
 
 | Project | What it demonstrates | Stack |
 | :--- | :--- | :--- |
-| [ThriftX — circular fashion marketplace](https://github.com/retrostyler/thriftx-ecommerce-marketplace) | Two-sided product: buyer journeys, seller tooling, authentication, catalog and orders. | React, Firebase |
+| [ThriftX — circular fashion marketplace](https://github.com/retrostyler/thriftx-ecommerce-marketplace) | Two-sided commerce: buyer, seller and admin workflows, payments and shipping integrations. | Next.js, Firebase, Razorpay, Shiprocket |
 | [Player Journey Visualizer](https://github.com/retrostyler/User-tracking-open-world) · [Demo](https://user-tracking-open-world.netlify.app/) | Interactive gameplay replays, event analysis and spatial heatmaps from raw telemetry. | React, Python, pandas, Parquet |
 | [Self-Hosted AI Workstation](https://github.com/retrostyler/Self-Hosted-AI-Workstation) | Local inference, model serving and self-hosted AI infrastructure. | Ollama, Docker, Open WebUI |
 | [Product & engineering portfolio](https://arhamaqeel.vercel.app/) | Case studies, technical notes, research and product experiments. | Next.js, TypeScript, Keystatic |
