@@ -13,7 +13,7 @@ I build products, software and AI/data systems that turn ambiguous problems into
 | Project | What it demonstrates | Stack |
 | :--- | :--- | :--- |
 | [ThriftX — circular fashion marketplace](https://github.com/retrostyler/thriftx-ecommerce-marketplace) | Two-sided commerce: buyer, seller and admin workflows, payments and shipping integrations. | Next.js, Firebase, Razorpay, Shiprocket |
-| [Player Journey Visualizer](https://github.com/retrostyler/User-tracking-open-world) · [Demo](https://user-tracking-open-world.netlify.app/) | Interactive gameplay replays, event analysis and spatial heatmaps from raw telemetry. | React, Python, pandas, Parquet |
+| [Player Journey Visualizer](https://github.com/retrostyler/User-tracking-open-world) · [Demo](https://user-tracking-open-world.netlify.app/) | Interactive gameplay replays, spatial heatmaps and a tested, reproducible Parquet-to-JSON pipeline. | React, Python, pandas, Parquet |
 | [Self-Hosted AI Workstation](https://github.com/retrostyler/Self-Hosted-AI-Workstation) | Local inference, model serving and a reproducible latency/throughput benchmark harness with automated tests. | Ollama, Docker, Python, Open WebUI |
 | [Product & engineering portfolio](https://arhamaqeel.vercel.app/) | Case studies, technical notes, research and product experiments. | Next.js, TypeScript, Keystatic |
 
@@ -23,7 +23,7 @@ I build products, software and AI/data systems that turn ambiguous problems into
 
 - **Marketplace security:** [ThriftX hardening change set](https://github.com/retrostyler/thriftx-ecommerce-marketplace/pull/1) — server-side payment verification, ownership checks, Firebase security rules and emulator tests. Production readiness requires further validation.
 - **Inference evaluation:** [Ollama benchmark harness](https://github.com/retrostyler/Self-Hosted-AI-Workstation/blob/main/benchmark.py) — repeatable local measurements of latency, throughput and failure rates; includes unit tests.
-- **Data visualization:** [Player Journey Visualizer documentation](https://github.com/retrostyler/User-tracking-open-world) — architecture, telemetry processing and reproducible setup.
+- **Data visualization:** [Player Journey Visualizer](https://github.com/retrostyler/User-tracking-open-world) — deterministic synthetic match generation, timestamp and coordinate validation, path sampling, replay and heatmaps; [pipeline CI](https://github.com/retrostyler/User-tracking-open-world/actions/runs/47547628444).
 
 ## Applied AI and reliability labs
 
