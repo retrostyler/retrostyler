@@ -25,6 +25,17 @@ I build products, software and AI/data systems that turn ambiguous problems into
 - **Inference evaluation:** [Ollama benchmark harness](https://github.com/retrostyler/Self-Hosted-AI-Workstation/blob/main/benchmark.py) — repeatable local measurements of latency, throughput and failure rates; includes unit tests.
 - **Data visualization:** [Player Journey Visualizer documentation](https://github.com/retrostyler/User-tracking-open-world) — architecture, telemetry processing and reproducible setup.
 
+## Applied AI and reliability labs
+
+| Lab | Engineering evidence |
+| :--- | :--- |
+| [Agent workspace](https://github.com/retrostyler/Self-Hosted-AI-Workstation/tree/main/agent_lab) | Tool authorization, structured output, durable approval history, interactive evaluation reports |
+| [Retrieval evaluation](https://github.com/retrostyler/Self-Hosted-AI-Workstation/tree/main/rag_lab) | BM25, verifiable quotations, abstention, Recall@k and MRR; optional local-model evidence selection |
+| [Code-review regression](https://github.com/retrostyler/Self-Hosted-AI-Workstation/tree/main/review_lab) | Python AST rules, finding fingerprints, baseline comparison and optional local-model triage |
+| [Clinical intake workflow](https://github.com/retrostyler/clinical-intake) | Synthetic-only structured workflow, privacy controls, session isolation and regression tests |
+
+These are reproducible engineering prototypes, not claims of production or clinical deployment. Local model quality requires separate evaluation.
+
 ## How I work
 
 - **Product:** problem discovery, prioritization, MVP design, experimentation and outcome measurement.
