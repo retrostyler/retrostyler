@@ -19,6 +19,8 @@ I build products, software and AI/data systems that turn ambiguous problems into
 
 ## Engineering evidence
 
+- **Agent reliability:** [Agent Reliability Lab](https://github.com/retrostyler/Self-Hosted-AI-Workstation/tree/main/agent_lab) — scoped tool execution, approval gates, structured outputs, trace reporting, local model adapter and repeatable synthetic evaluations.
+
 - **Marketplace security:** [ThriftX hardening change set](https://github.com/retrostyler/thriftx-ecommerce-marketplace/pull/1) — server-side payment verification, ownership checks, Firebase security rules and emulator tests. Production readiness requires further validation.
 - **Inference evaluation:** [Ollama benchmark harness](https://github.com/retrostyler/Self-Hosted-AI-Workstation/blob/main/benchmark.py) — repeatable local measurements of latency, throughput and failure rates; includes unit tests.
 - **Data visualization:** [Player Journey Visualizer documentation](https://github.com/retrostyler/User-tracking-open-world) — architecture, telemetry processing and reproducible setup.
@@ -48,7 +50,7 @@ I build products, software and AI/data systems that turn ambiguous problems into
 
 ## Exploring now
 
-Practical AI systems that move beyond demos: reliable tool use, evaluation, human-in-the-loop workflows, product analytics and cost-aware deployment.
+Practical AI systems that move beyond demos: reliable tool use, evaluation, human-in-the-loop workflows, product analytics and cost-aware deployment. The Agent Reliability Lab explores these ideas with a synthetic support-ticket workflow and an offline evaluation dashboard.
 
 ---
 
