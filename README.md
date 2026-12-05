@@ -12,7 +12,7 @@ I build products, software and AI/data systems that turn ambiguous problems into
 | :--- | :--- | :--- |
 | [Local AI Workstation](https://github.com/retrostyler/Self-Hosted-AI-Workstation) | Local LLM inference, agent reliability, retrieval evaluation and review automation | [35 tests](https://github.com/retrostyler/Self-Hosted-AI-Workstation/actions/runs/47560323786) |
 | [ThriftX Marketplace](https://github.com/retrostyler/thriftx-ecommerce-marketplace) | Multi-role commerce, payments, shipping, authorization and product workflows | [273 named tests + rules checks](https://github.com/retrostyler/thriftx-ecommerce-marketplace/actions/runs/47543579446) |
-| [Player Journey Visualizer](https://github.com/retrostyler/User-tracking-open-world) | Reproducible Parquet-to-JSON pipeline, spatial analytics and React replay | [9 tests](https://github.com/retrostyler/User-tracking-open-world/actions/runs/47547738735) |
+| [Player Journey Visualizer](https://github.com/retrostyler/User-tracking-open-world) | Reproducible Parquet-to-JSON pipeline, spatial analytics and React replay | [9 tests](https://github.com/retrostyler/User-tracking-open-world/actions/runs/47560900937) |
 | [Clinical Intake](https://github.com/retrostyler/clinical-intake) | Synthetic structured workflow, session isolation and privacy controls | [5 tests](https://github.com/retrostyler/clinical-intake/actions/runs/47545011956) |
 
 ## Applied AI engineering

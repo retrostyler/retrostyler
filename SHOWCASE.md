@@ -6,7 +6,7 @@ A curated index of public implementation work and verifiable engineering checks.
 | --- | ---: | --- |
 | AI Workstation and reliability labs | 35 | [CI](https://github.com/retrostyler/Self-Hosted-AI-Workstation/actions/runs/47560323786) |
 | ThriftX | 266 application + 7 core security | [CI](https://github.com/retrostyler/thriftx-ecommerce-marketplace/actions/runs/47543579446) |
-| Player Journey Visualizer | 6 Python + 3 JavaScript | [CI](https://github.com/retrostyler/User-tracking-open-world/actions/runs/47547738735) |
+| Player Journey Visualizer | 6 Python + 3 JavaScript | [CI](https://github.com/retrostyler/User-tracking-open-world/actions/runs/47560900937) |
 | Clinical Intake | 5 | [CI](https://github.com/retrostyler/clinical-intake/actions/runs/47545011956) |
 | **Total** | **322** | Additional Firebase rules checks excluded from this count |
 
@@ -38,9 +38,9 @@ The [synthetic benchmark example](https://github.com/retrostyler/Self-Hosted-AI-
 
 **Implementation:** Parquet ingestion, timestamp controls, coordinate conversion, path downsampling, heatmap aggregation and static React replay.
 
-**Evidence:** six fictional matches, 156 rows, no out-of-bounds synthetic coordinates, deterministic generated assets checked in and verified in CI. Original telemetry and map asset redistribution permissions remain unverified.
+**Evidence:** six fictional matches, 156 rows, no out-of-bounds synthetic coordinates, deterministic generated assets checked in and verified in CI. The current tree and verified build contain only generated telemetry and schematic backgrounds. Historical commits and earlier deployments may still contain original assets; redistribution rights remain unverified.
 
-[Source](https://github.com/retrostyler/User-tracking-open-world) · [Synthetic fixture change](https://github.com/retrostyler/User-tracking-open-world/pull/2)
+[Source](https://github.com/retrostyler/User-tracking-open-world) · [Synthetic-only build change](https://github.com/retrostyler/User-tracking-open-world/pull/3)
 
 ## 4. Privacy-conscious workflow design
 
