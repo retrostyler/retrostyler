@@ -10,7 +10,7 @@ I build products, software and AI/data systems that turn ambiguous problems into
 
 | Project | What it demonstrates | Verified checks |
 | :--- | :--- | :--- |
-| [Local AI Workstation](https://github.com/retrostyler/Self-Hosted-AI-Workstation) | Local LLM inference, agent reliability, retrieval evaluation and review automation | [34 tests](https://github.com/retrostyler/Self-Hosted-AI-Workstation/actions/runs/47547703441) |
+| [Local AI Workstation](https://github.com/retrostyler/Self-Hosted-AI-Workstation) | Local LLM inference, agent reliability, retrieval evaluation and review automation | [35 tests](https://github.com/retrostyler/Self-Hosted-AI-Workstation/actions/runs/47560323786) |
 | [ThriftX Marketplace](https://github.com/retrostyler/thriftx-ecommerce-marketplace) | Multi-role commerce, payments, shipping, authorization and product workflows | [273 named tests + rules checks](https://github.com/retrostyler/thriftx-ecommerce-marketplace/actions/runs/47543579446) |
 | [Player Journey Visualizer](https://github.com/retrostyler/User-tracking-open-world) | Reproducible Parquet-to-JSON pipeline, spatial analytics and React replay | [9 tests](https://github.com/retrostyler/User-tracking-open-world/actions/runs/47547738735) |
 | [Clinical Intake](https://github.com/retrostyler/clinical-intake) | Synthetic structured workflow, session isolation and privacy controls | [5 tests](https://github.com/retrostyler/clinical-intake/actions/runs/47545011956) |
@@ -20,9 +20,9 @@ I build products, software and AI/data systems that turn ambiguous problems into
 - [Agent Reliability Lab](https://github.com/retrostyler/Self-Hosted-AI-Workstation/tree/main/agent_lab): validated tool use, approval gates, structured outputs, execution budgets and durable evaluation history.
 - [Retrieval Evaluation Lab](https://github.com/retrostyler/Self-Hosted-AI-Workstation/tree/main/rag_lab): BM25, verifiable quotations, abstention, Recall@k and MRR.
 - [Code Review Lab](https://github.com/retrostyler/Self-Hosted-AI-Workstation/tree/main/review_lab): AST-based checks, stable fingerprints, regression comparison and optional local-model prioritization.
-- [Inference benchmark](https://github.com/retrostyler/Self-Hosted-AI-Workstation/blob/main/benchmark.py): local latency, throughput and failure measurement.
+- [Inference benchmark](https://github.com/retrostyler/Self-Hosted-AI-Workstation/blob/main/benchmark.py): local latency, throughput and failure measurement. [Illustrative report](https://github.com/retrostyler/Self-Hosted-AI-Workstation/tree/main/examples) (simulated, not measured).
 
-**Evaluation snapshot (Dec 5, 2026):** 321 named automated tests across four repositories; 5/5 scripted agent cases and 6/6 synthetic retrieval cases. These checks are reproducible, not production certifications or live-model performance scores. See [scope and limitations](./SHOWCASE.md).
+**Evaluation snapshot (Dec 5, 2026):** 322 named automated tests across four repositories; 5/5 scripted agent cases and 6/6 synthetic retrieval cases. These checks are reproducible, not production certifications or live-model performance scores. See [scope and limitations](./SHOWCASE.md).
 
 ## Technical toolkit
 

@@ -4,11 +4,11 @@ A curated index of public implementation work and verifiable engineering checks.
 
 | Repository | Verified named tests | Evidence |
 | --- | ---: | --- |
-| AI Workstation and reliability labs | 34 | [CI](https://github.com/retrostyler/Self-Hosted-AI-Workstation/actions/runs/47547703441) |
+| AI Workstation and reliability labs | 35 | [CI](https://github.com/retrostyler/Self-Hosted-AI-Workstation/actions/runs/47560323786) |
 | ThriftX | 266 application + 7 core security | [CI](https://github.com/retrostyler/thriftx-ecommerce-marketplace/actions/runs/47543579446) |
 | Player Journey Visualizer | 6 Python + 3 JavaScript | [CI](https://github.com/retrostyler/User-tracking-open-world/actions/runs/47547738735) |
 | Clinical Intake | 5 | [CI](https://github.com/retrostyler/clinical-intake/actions/runs/47545011956) |
-| **Total** | **321** | Additional Firebase rules checks excluded from this count |
+| **Total** | **322** | Additional Firebase rules checks excluded from this count |
 
 ## 1. Local AI engineering
 
@@ -29,6 +29,8 @@ A curated index of public implementation work and verifiable engineering checks.
 **Evidence:** production build, application tests, security tests, rules emulators and production npm audit passed in the linked run. The npm audit is time-specific and does not establish full security. Historical data, live payment flows, refund reconciliation, production configuration, coupon and multi-seller checkout behavior still need validation or further implementation.
 
 [Marketplace](https://github.com/retrostyler/thriftx-ecommerce-marketplace) · [Security change](https://github.com/retrostyler/thriftx-ecommerce-marketplace/pull/1) · [Rollout guide](https://github.com/retrostyler/thriftx-ecommerce-marketplace/blob/main/docs/security-rollout.md)
+
+The [synthetic benchmark example](https://github.com/retrostyler/Self-Hosted-AI-Workstation/tree/main/examples) demonstrates report format and consistency checks; it is not a GPU measurement.
 
 ## 3. Reproducible telemetry
 

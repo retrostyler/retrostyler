@@ -31,5 +31,5 @@ for name in ("README.md","SHOWCASE.md"):
         if target.startswith(("https://","http://","#")): continue
         assert (root/target).exists(), target
 assert sum("/actions/runs/" in link for link in p.links)==4
-assert "321" in (root/"docs/index.html").read_text()
+assert "322" in (root/"docs/index.html").read_text()
 print("Showcase local references and four CI evidence links verified")
